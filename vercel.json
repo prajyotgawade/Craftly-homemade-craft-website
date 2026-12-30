@@ -2,11 +2,11 @@
   "crons": [
     {
       "path": "/api/cron/expire-orders",
-      "schedule": "0,10,20,30,40,50 * * * *"
+      "schedule": "0 2 * * *"
     },
     {
       "path": "/api/shipping/sync",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 4 * * *"
     },
     {
       "path": "/api/cron/cleanup",

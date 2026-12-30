@@ -94,3 +94,8 @@ export async function POST(request: Request): Promise<NextResponse> {
     { headers: { "cache-control": "no-store" } }
   );
 }
+
+// Vercel Cron invokes routes via GET; keep POST for manual/external triggers.
+export async function GET(request: Request): Promise<NextResponse> {
+  return POST(request);
+}
